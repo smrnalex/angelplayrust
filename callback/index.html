@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AngelPlayRust — authorization</title><link rel="stylesheet" href="../style.css"></head><body>
+<h1>Authorization finished</h1>
+<p>Copy this whole address and send it to the AngelPlayRust bot in Telegram:</p>
+<textarea id="u" rows="5" style="width:100%" readonly></textarea>
+<p><button id="b">Copy</button> <span id="s" class="muted"></span></p>
+<script>
+const u=document.getElementById('u');u.value=location.href;
+document.getElementById('b').onclick=()=>{u.select();navigator.clipboard.writeText(location.href).then(()=>{document.getElementById('s').textContent='Copied';});};
+</script>
+</body></html>
